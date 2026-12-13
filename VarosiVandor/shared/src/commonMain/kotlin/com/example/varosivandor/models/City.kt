@@ -13,4 +13,7 @@ class City(
             Description,
             Longitude,
             Latitude) {
+
+
+
 }
