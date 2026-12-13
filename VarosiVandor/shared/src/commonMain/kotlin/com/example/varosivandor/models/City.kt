@@ -7,6 +7,7 @@ class City(
         Description: String,
         Longitude: Double,
         Latitude: Double,
+        val Image: String,
         val Attractions: List<Attraction>
         ): Place(
             Name,
